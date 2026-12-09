@@ -1,5 +1,5 @@
 // Guarda la aplicación en el teléfono para que abra sin internet
-const CACHE = 'tazones-db14a2b101';
+const CACHE = 'tazones-cb04603b07';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(
