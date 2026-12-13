@@ -4719,7 +4719,7 @@ ${h}
         <p class="sec-desc">Título arriba y una tarjeta abajo con los datos y el precio. Usa la misma letra y colores del diseño${y.settings.logo?", y lleva el logo de tu negocio":""}.</p>
         ${t.info.on?`<label class="fld">Título<input class="inp" id="v-info-title" maxlength="40" value="${Pt(t.info.title)}"></label>
         <label class="fld">Datos (una línea por dato)<textarea id="v-info-lines" rows="3">${Pt(t.info.lines)}</textarea></label>
-        <label class="fld">Precio<input class="inp" id="v-info-price" maxlength="20" value="${Pt(t.info.price)}"></label>
+        <label class="fld">Precio (déjalo vacío para no mostrarlo)<input class="inp" id="v-info-price" maxlength="20" value="${Pt(t.info.price)}"></label>
         <button class="btn small" id="v-info-reset">Volver a los datos de la cotización</button>`:""}
       </div>
 
